@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Main Menu -->
+  <div id="menu" class="menu">
+    <h1>Tic Tac Toe</h1>
+    <button onclick="chooseMode('pvp')">Player vs Player</button>
+    <button onclick="showDifficulty()">Player vs Computer</button>
+  </div>
+
+  <!-- Difficulty Selection -->
+  <div id="difficulty" class="menu hidden">
+    <button class="back-btn" onclick="goBackToMenu()">⬅ Back</button>
+    <h2>Select Difficulty</h2>
+    <button onclick="chooseMode('easy')">Easy</button>
+    <button onclick="chooseMode('medium')">Medium</button>
+    <button onclick="chooseMode('hard')">Hard</button>
+  </div>
+
+  <!-- Game Container -->
+  <div id="game" class="hidden">
+    <button class="back-btn" onclick="goBackToMenu()">⬅ Back</button>
+    <h2 id="status">Player X's Turn</h2>
+    <div id="board" class="board"></div>
+    <button onclick="resetGame()">Restart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
